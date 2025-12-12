@@ -1,0 +1,172 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "mission": "Create a 'Modern Artisan' sweet shop experience that blends the tactile warmth of a patisserie with the precision of a Swiss inventory system.",
+    "principles": [
+      "Fusion: Patisserie Warmth x Swiss Precision",
+      "Emotion: Craving (Customer) vs Control (Admin)",
+      "Content: Food photography is the hero",
+      "Negative Space: Luxurious breathing room",
+      "Contrast: Soft curves for sweets, rigid grids for data"
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Fraunces",
+        "weights": ["300", "600", "700"],
+        "usage": "All H1-H3 headings. Use 'Soft' optical sizing if available.",
+        "fallback": "serif"
+      },
+      "body": {
+        "family": "Outfit",
+        "weights": ["400", "500", "600"],
+        "usage": "Paragraphs, UI elements, buttons, data tables.",
+        "fallback": "sans-serif"
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "weights": ["400"],
+        "usage": "Stock numbers, SKUs, prices in admin panel.",
+        "fallback": "monospace"
+      }
+    },
+    "rules": [
+      "Headings must use tight tracking (-0.02em).",
+      "Overlines must be uppercase, tracked wide (0.1em), and small (text-xs).",
+      "Price tags should use the Heading font (Fraunces) for character."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "main": "#D81E5B",
+        "hover": "#AD1849",
+        "foreground": "#FFFFFF",
+        "description": "Raspberry Jam - Use for primary CTAs and key accents."
+      },
+      "secondary": {
+        "main": "#F4A261",
+        "hover": "#E76F51",
+        "foreground": "#FFFFFF",
+        "description": "Apricot Glaze - Use for secondary actions and highlights."
+      },
+      "background": {
+        "main": "#FDFBF7",
+        "paper": "#FFFFFF",
+        "admin_sidebar": "#1A1A1A",
+        "description": "Vanilla Cream - Warm, appetizing base. Avoid pure white #FFFFFF for main backgrounds."
+      },
+      "text": {
+        "primary": "#2D2424",
+        "secondary": "#6D5D5D",
+        "muted": "#9E8E8E",
+        "inverse": "#FDFBF7",
+        "description": "Dark Chocolate - Softer than pure black."
+      },
+      "status": {
+        "success": "#8BC34A",
+        "warning": "#FFC107",
+        "error": "#E53935",
+        "info": "#29B6F6"
+      }
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(180deg, rgba(253,251,247,0) 0%, #FDFBF7 100%)",
+      "sweet_glow": "radial-gradient(circle at center, rgba(216,30,91,0.15) 0%, rgba(253,251,247,0) 70%)"
+    }
+  },
+  "layout": {
+    "spacing_scale": {
+      "base": "4px",
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-12 md:gap-24"
+    },
+    "grids": {
+      "customer_gallery": {
+        "type": "Bento/Tetris",
+        "classes": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",
+        "rules": "Mix aspect ratios. Feature 'Best Sellers' in col-span-2 row-span-2 cards."
+      },
+      "admin_dashboard": {
+        "type": "Control Room",
+        "classes": "grid grid-cols-1 md:grid-cols-12 gap-4",
+        "rules": "Dense data. Sidebar fixed left. Top bar sticky."
+      }
+    },
+    "radius": {
+      "cards": "rounded-2xl",
+      "buttons": "rounded-full",
+      "inputs": "rounded-lg"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D81E5B] text-white hover:bg-[#AD1849] shadow-lg shadow-[#D81E5B]/20 transition-all hover:-translate-y-0.5 active:translate-y-0",
+      "secondary": "bg-[#FDFBF7] border-2 border-[#D81E5B]/10 text-[#D81E5B] hover:bg-[#D81E5B]/5",
+      "ghost": "hover:bg-[#2D2424]/5 text-[#2D2424]"
+    },
+    "cards": {
+      "product": "group relative bg-white border border-[#2D2424]/5 shadow-sm hover:shadow-[0_20px_40px_-15px_rgba(45,36,36,0.1)] transition-all duration-300 overflow-hidden",
+      "admin_stat": "bg-white border border-gray-100 shadow-sm p-6 flex flex-col justify-between"
+    },
+    "inputs": {
+      "style": "bg-[#FDFBF7] border border-[#2D2424]/10 focus:border-[#D81E5B] focus:ring-2 focus:ring-[#D81E5B]/20 transition-all"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "0 10px 40px -10px rgba(45,36,36,0.05)",
+      "colored": "0 10px 30px -10px rgba(216,30,91,0.25)"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E\")"
+    },
+    "animations": {
+      "hover_lift": "transition-transform duration-300 ease-out hover:-translate-y-1",
+      "fade_in": "animate-in fade-in duration-500 slide-in-from-bottom-4"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1729875749749-2801a4f874f1?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "sweets": [
+        {
+          "category": "donuts",
+          "url": "https://images.unsplash.com/photo-1708436078056-00126ecd36c4?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Gourmet donuts on rack"
+        },
+        {
+          "category": "cupcakes",
+          "url": "https://images.unsplash.com/photo-1750680230065-6d257a3e2dda?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Chocolate frosted cupcakes"
+        },
+        {
+          "category": "pastries",
+          "url": "https://images.unsplash.com/photo-1619685347769-c7e6d5a83b10?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Artisan pastries with sprinkles"
+        }
+      ]
+    },
+    "icons": "Use 'lucide-react' for all UI icons. Use 'Candy', 'Cookie', 'Croissant' icons for categories if available, or generic shapes."
+  },
+  "instructions_to_main_agent": {
+    "setup": [
+      "Install fonts: 'Fraunces' and 'Outfit' via Google Fonts in index.css.",
+      "Configure Tailwind theme with the colors and fonts defined above.",
+      "Ensure 'lucide-react' is installed."
+    ],
+    "implementation_rules": [
+      "Use the 'noise' texture as a fixed overlay on the body with pointer-events-none to give a paper feel.",
+      "For the Admin Dashboard, switch to a high-density layout. Reduce padding, use the Mono font for numbers.",
+      "For the Customer View, prioritize large images. The 'Add to Cart' button should be prominent and 'tasty' (pill shaped, gradient or rich color).",
+      "All interactive elements MUST have data-testid attributes (e.g., data-testid='buy-btn-donut').",
+      "Do not use generic 'alert' boxes. Use 'Sonner' toasts for notifications (e.g., 'Added to cart!')."
+    ],
+    "universal_guidelines": [
+      "Avoid 'AI Slop': No generic centered layouts. Use asymmetry.",
+      "No gradients for text. Keep text legible and high contrast.",
+      "Micro-interactions: Buttons should scale down slightly on click (active:scale-95)."
+    ]
+  }
+}
